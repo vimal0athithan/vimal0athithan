@@ -1,9 +1,16 @@
-# vimal0athithan
-# About me
-<!-- I am going to write about myself and my skills, hobbies, and interests. !-->
-I am Vimal Athithan, currently pursuing my final year in Mechanical Engineering at SASTRA. My interests lie in robotics (ROS2, Gazebo), designing components using CAD software such as SolidWorks and Catia, and performing CFD analyses with Python and ANSYS. I also have experience with MATLAB. Let's stay in touch and contribute more. Cheers!
-# Contact 
+# Vimal Athithan G
+
+Hi, I'm Vimal, a 2026 B.Tech Mechanical Engineering graduate from SASTRA.
+
+I like understanding how things work by modelling and building them. My interests include robotics, design, simulation and thermal-fluid engineering.
+
+## Tools I have used
+SolidWorks, CATIA, ANSYS, MATLAB, Python, Modelica, ROS 2, Gazebo
+
+## Contact
 vimalgnani@gmail.com
+
+Always happy to learn and connect.
 
 
 
